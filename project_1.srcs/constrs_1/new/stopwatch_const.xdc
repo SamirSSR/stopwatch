@@ -14,4 +14,28 @@ set_property IOSTANDARD LVCMOS33 [get_ports reset]
 set_property IOSTANDARD LVCMOS33 [get_ports btn_in]
 
 
+# PMOD JA - top and bottom 8 data pins
 set_property PACKAGE_PIN Y11 [get_ports {ssd[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[0]}]
+
+set_property PACKAGE_PIN AA11 [get_ports {ssd[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[1]}]
+
+set_property PACKAGE_PIN AB11 [get_ports {ssd[2]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[2]}]
+
+set_property PACKAGE_PIN AB10 [get_ports {ssd[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[3]}]
+
+set_property PACKAGE_PIN AA9 [get_ports {ssd[4]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[4]}]
+
+set_property PACKAGE_PIN AA8 [get_ports {ssd[5]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[5]}]
+
+set_property PACKAGE_PIN Y8 [get_ports {ssd[6]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[6]}]
+
+set_property PACKAGE_PIN Y7 [get_ports {ssd[7]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {ssd[7]}]
+

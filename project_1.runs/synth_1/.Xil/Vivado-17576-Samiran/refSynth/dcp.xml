@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<Checkpoint Version="24" Minor="0">
+	<BUILD_NUMBER Name="6140274"/>
+	<FULL_BUILD Name="SW Build 6140274 on Thu May 22 00:12:29 MDT 2025"/>
+	<PRODUCT Name="Vivado v2025.1 (64-bit)"/>
+	<Part Name="xc7z020clg484-1"/>
+	<FeatureSet Name="FeatureSet_Classic"/>
+	<NEXTGEN_VERSAL Name="0"/>
+	<BoardPart Name="digilentinc.com:zedboard:part0:1.1"/>
+	<Top Name="stopwatch"/>
+	<DisableAutoIOBuffers Name="0"/>
+	<OutOfContext Name="0"/>
+	<MacroLevel Name="1"/>
+	<RunGenerated Name="1"/>
+	<HDPlatform Name="0"/>
+	<File Type="VERILOG_STUB" Name="stopwatch_stub.v" ModTime="1762919730"/>
+	<File Type="VHDL_STUB" Name="stopwatch_stub.vhdl" ModTime="1762919730"/>
+	<File Type="PARAMXML" Name="stopwatch_param.xml" ModTime="1762919730"/>
+	<File Type="PARAMXML" Name="stopwatch_param.xml" ModTime="1762919730"/>
+	<File Type="XN" Name="stopwatch.xn" ModTime="1762919730"/>
+	<File Type="SHAPE" Name="stopwatch.shape" ModTime="1762919730"/>
+	<File Type="EDIF" Name="stopwatch.edf" ModTime="1762919730"/>
+	<File Type="INCR" Name="stopwatch.incr" ModTime="1762919730"/>
+	<File Type="RDA" Name="stopwatch.rda" ModTime="1762919730"/>
+	<File Type="JSON_RDA" Name="stopwatch_rda.json" ModTime="1762919730"/>
+	<File Type="WDF" Name="stopwatch.wdf" ModTime="1762919730"/>
+	<File Type="SYNTH" Name="stopwatch.synth" ModTime="1762919730"/>
+</Checkpoint>
+
