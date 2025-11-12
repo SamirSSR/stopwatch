@@ -35,7 +35,7 @@ module stopwatch #(
     counter_4bit u_counter (.clk(clk), .clk_enable(clk_enable), .reset_counter(reset), .enable(enable), .count(count));
 
     // 7-segment display logic (active-low segments)
-    always @(posedge clk) begin
+    always @(*) begin
         case (count)
             4'd0:  ssd <= 7'b1111110;
             4'd1:  ssd <= 7'b0110000;

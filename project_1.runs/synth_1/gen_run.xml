@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1762920200" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/stopwatch.dcp">
+<GenRun Id="synth_1" LaunchPart="xc7z020clg484-1" LaunchTime="1762920810" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/stopwatch.dcp">
   <File Type="PA-TCL" Name="stopwatch.tcl"/>
   <File Type="REPORTS-TCL" Name="stopwatch_reports.tcl"/>
   <File Type="RDS-RDS" Name="stopwatch.vds"/>
