@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/SAMIRAN RABHA/5th Sem/project_1/project_1.srcs/sources_1/new/counter_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module counter_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/SAMIRAN RABHA/5th Sem/project_1/project_1.srcs/sources_1/new/debounce.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module debounce_sw
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/SAMIRAN RABHA/5th Sem/project_1/project_1.srcs/sources_1/new/fsm_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsm_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/SAMIRAN RABHA/5th Sem/project_1/project_1.srcs/sources_1/new/stopwatch.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module stopwatch
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/SAMIRAN RABHA/5th Sem/project_1/project_1.srcs/sim_1/new/stopwatch_Tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module stopwatch_tb

@@ -1,7 +1,7 @@
-Running: xsim.dir/stopwatch_tb_behav/xsimk.exe -simmode gui -wdb stopwatch_tb_behav.wdb -simrunnum 0 -socket 62056
+Running: xsim.dir/stopwatch_tb_behav/xsimk.exe -simmode gui -wdb stopwatch_tb_behav.wdb -simrunnum 0 -socket 54108
 Design successfully loaded
-Design Loading Memory Usage: 10756 KB (Peak: 10756 KB)
-Design Loading CPU Usage: 62 ms
+Design Loading Memory Usage: 10736 KB (Peak: 10736 KB)
+Design Loading CPU Usage: 31 ms
 Simulation completed
-Simulation Memory Usage: 11944 KB (Peak: 11944 KB)
-Simulation CPU Usage: 139 ms
+Simulation Memory Usage: 11948 KB (Peak: 11948 KB)
+Simulation CPU Usage: 62 ms
