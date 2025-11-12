@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date         : Wed Nov 12 09:49:27 2025
+| Date         : Wed Nov 12 16:03:17 2025
 | Host         : Samiran running 64-bit major release  (build 9200)
 | Command      : report_utilization -file stopwatch_utilization_synth.rpt -pb stopwatch_utilization_synth.pb
 | Design       : stopwatch

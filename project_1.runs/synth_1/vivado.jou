@@ -3,8 +3,8 @@
 # SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
 # IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
 # SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-# Start of session at: Wed Nov 12 09:48:57 2025
-# Process ID         : 20008
+# Start of session at: Wed Nov 12 16:01:19 2025
+# Process ID         : 2332
 # Current directory  : D:/SAMIRAN RABHA/5th Sem/project_1/project_1.runs/synth_1
 # Command line       : vivado.exe -log stopwatch.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source stopwatch.tcl
 # Log file           : D:/SAMIRAN RABHA/5th Sem/project_1/project_1.runs/synth_1/stopwatch.vds
@@ -19,6 +19,6 @@
 # Host memory        : 16833 MB
 # Swap memory        : 1073 MB
 # Total Virtual      : 17907 MB
-# Available Virtual  : 4332 MB
+# Available Virtual  : 6131 MB
 #-----------------------------------------------------------
 source stopwatch.tcl -notrace
